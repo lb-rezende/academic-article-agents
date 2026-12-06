@@ -1,0 +1,3 @@
+Schedule pressure is a recognised driver of design rework, yet its magnitude in infrastructure programmes remains poorly quantified. This study examines the relationship between schedule compression and rework volume in rail programmes. Drawing on change-order records from 12 programmes, rework episodes were coded and regressed on compression indices. The findings show a 42% increase in rework volume under high compression, concentrated in 3 design interfaces. Programme governance should therefore treat compression as a source of rework, informing both programme theory and sponsor practice.
+
+Keywords: design rework; schedule compression; infrastructure programmes; project governance

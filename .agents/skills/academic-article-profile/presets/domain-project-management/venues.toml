@@ -1,0 +1,43 @@
+# Preset: four social-science Project Management journals. Limits checked against the author
+# guides in 2026; always confirm the current guide before submission.
+domain_preset = "domain-project-management"
+
+[[journals]]
+name = "International Journal of Project Management"
+short = "IJPM"
+publisher = "Elsevier / APM-IPMA"
+style_pack = "elsevier-harvard"
+abstract_words = 150
+structured_abstract = false
+keywords = [2, 7]
+prose_language = "en-GB"
+
+[[journals]]
+name = "Project Management Journal"
+short = "PMJ"
+publisher = "Sage / PMI"
+style_pack = "apa7"
+abstract_words = 250
+structured_abstract = false
+keywords = [4, 6]
+prose_language = "en-US"
+
+[[journals]]
+name = "International Journal of Managing Projects in Business"
+short = "IJMPB"
+publisher = "Emerald"
+style_pack = "emerald-harvard"
+abstract_words = 250
+structured_abstract = true
+keywords = [3, 6]
+prose_language = "en-GB"
+
+[[journals]]
+name = "Project Leadership and Society"
+short = "PLS"
+publisher = "Elsevier / IPMA"
+style_pack = "elsevier-harvard"
+abstract_words = 250
+structured_abstract = false
+keywords = [1, 7]
+prose_language = "en-GB"

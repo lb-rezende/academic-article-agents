@@ -1,0 +1,29 @@
+# Synthetic Gold — FRAMEWORK Register ("2. Theoretical framework")
+
+Fictitious study: governance flexibility in inter-organisational infrastructure programmes. All citations are invented for illustration. The prose below is the calibration standard: 0 FAIL / 0 WARN through `check_litreview.py`. Commentary follows the prose.
+
+---
+
+## 2. Theoretical framework
+
+Project governance research has matured from a control-oriented discipline concerned with compliance and reporting into a field that treats governance as an adaptive capability of temporary organisations. Early work established governance as the framework of authority and accountability within which projects deliver their objectives, largely modelled on corporate governance boards and stage gates (Turner, 2014; Ahola et al., 2016). A subsequent stream repositioned governance as a dynamic arrangement that must be designed for the project's context rather than inherited from the permanent organisation, particularly where multiple organisations share delivery responsibility (Derakhshan et al., 2019; Musawir et al., 2020). This study sits in that second stream and asks how governance arrangements flex without losing legitimacy.
+
+The lens adopted here is contingency theory as applied to temporary organisations. Its central tenet is that organisational effectiveness follows from the fit between structure and context, so no governance design is universally superior (Shenhar, 2001; Joslin and Müller, 2015). Applied to inter-organisational programmes, the theory predicts that governance arrangements which match the programme's uncertainty and stakeholder plurality will outperform arrangements imported unchanged from any single parent organisation. Fit, in this reading, is not a one-off design choice but a condition that erodes as the context shifts, which is precisely why flexibility becomes theoretically interesting.
+
+Two constructs carry the argument. Governance flexibility is understood here as the capacity of a governance arrangement to adjust its decision rights, controls and coordination mechanisms during delivery while preserving accountability, following the definition consolidated by Müller and Martinsuo (2015). Governance legitimacy denotes the acceptance of those arrangements as appropriate by the organisations bound by them, in the tradition of institutional readings of projects (Biesenthal et al., 2018; Dille and Söderlund, 2011). Both definitions are deliberately behavioural. Flexibility is observed in recorded changes to decision rights, and legitimacy in the parties' continued adherence, which is how the case protocol operationalises them.
+
+Empirical evidence on the flexibility side of this relationship is consistent in direction but bounded in scope. Studies of megaprojects and programme alliances repeatedly find that arrangements able to renegotiate controls mid-course recover better from disruption than contractually frozen ones (Gil and Pinto, 2018; Denicol et al., 2020; Ahola et al., 2016). The boundary sits at the organisational level, since most of this evidence comes from single-owner megaprojects, where renegotiation happens inside one hierarchy. Whether the same recovery advantage holds when decision rights are shared across autonomous partners remains an open question, and the few multi-partner studies available reach mixed conclusions that their authors attribute to differences in contractual completeness rather than to governance behaviour itself (Benítez-Ávila et al., 2018; Musawir et al., 2020).
+
+The legitimacy side is where the tension concentrates. An established institutional line argues that frequent structural adjustment corrodes the taken-for-grantedness on which inter-organisational cooperation rests, so flexibility should carry a legitimacy cost (Biesenthal et al., 2018; Dille and Söderlund, 2011). Against this, governance scholars working on alliances report that visible responsiveness is itself a source of legitimacy, because partners read adaptation as competence rather than instability (Gil and Pinto, 2018; Derakhshan et al., 2019). These readings are not contradictory once the evidence is sorted by method. The corrosion findings come from longitudinal cases where adjustments were imposed unilaterally, while the responsiveness findings come from settings with joint decision forums. The divergence therefore points at a condition, namely who authors the change, that neither line has isolated.
+
+However, the literature stops short of explaining how programmes hold flexibility and legitimacy together when no single owner can impose either. Therefore, this study uses the contingency lens, with governance flexibility and governance legitimacy as its two constructs, to interpret how inter-organisational infrastructure programmes renegotiate their arrangements in practice. The case design described next follows the condition identified above by tracing who authors each governance change and how the partner organisations respond to it.
+
+---
+
+## Commentary (why this passes)
+
+- **Funnel visible:** field story (L1–L2) → lens with tenets (L4 via L1) → measurement-aware definitions (L3) → two evidence cycles (L5–L6, one per construct) → bridge with gap + explicit lens commitment + handoff (L7).
+- **Claim-first throughout:** no paragraph opens with a citation; groups of 2–3.
+- **Tension explained, not asserted:** the divergence is resolved BY METHOD (who authors the change) — critical honesty in action.
+- **The armed frame:** the commitment sentence names the lens AND both constructs; the handoff points at the case protocol (measurement-aware definitions planted earlier make the golden thread checkable).
+- **Register discipline:** no H-labels, no results, one "However" gap marker in the bridge, en-GB (-ise), zero banned words, no quotes, the profile's punctuation contract respected.

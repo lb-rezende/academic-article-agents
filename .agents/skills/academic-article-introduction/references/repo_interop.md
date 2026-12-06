@@ -1,0 +1,33 @@
+# Repo Interop — Working Inside an `academic-article-repo` Workspace
+
+The sibling `academic-article-repo` skill (v0.3.0+) standardises the article repository this skill usually runs inside. When the workspace is standardised, this skill must **consume the repo's artifacts instead of eliciting** and **obey the repo's house rules instead of its own fallbacks**. Loaded by `intro_architect_agent` (Step 0/1 detection + intake) and consulted by `intro_editor_agent` in `revise`.
+
+**Detection (Step 0):** a standardised repo has `README.md` + `AGENTS.md` + numbered governance files at root (`<strategy>`, `<resources>`, `<current-state>`, `<citations>`) and the folders `<todo-dir>/` and `<manuscript-dir>/`. Detect by **glob pattern, not exact name** (e.g. `<strategy>`, `<citations>` at root) — the naming convention has already changed once (unnumbered → `01`–`04` prefixes) and may again. If detected, **read `AGENTS.md` first**: it is the canonical house-rules file and wins over this skill's defaults wherever they overlap.
+
+## Artifact map — what to read and write where
+
+| Repo artifact | This skill READS it for | This skill WRITES to it |
+|---|---|---|
+| `<strategy>` | Topic, RQ, scope, methods, **target journal** (→ venue calibration), **manuscript word target** (→ proportion budget), the **committed contribution type** (→ Move 3 framing + Check 8 consistency guard). Respect the strategy file's maturity field (pt-BR layout: `maturidade`): if `brainstorm`/`refining`, treat these as provisional inputs and mark the objective on the write-last watch; hard consistency checks apply only when `closed`. | Never edits it. If the intro work surfaces a strategy conflict (e.g. the gap no longer matches the declared objective), flag it + open a to-do (house rule: owner wins, never resolve silently). |
+| `<citations>` | **Always pass it as `--references` to `check_intro.py`** (Tier 1 corpus cross-check — untraceable citation = fabrication FAIL). | When `revise`/`full-intro` introduces or requires a new citation, **add a ledger entry** (claim, cite, PDF path if known, **identifier: DOI — copied from the source, never derived; ISBN for books; an explicit no-DOI marker otherwise** (repo AGENTS §6, v0.3.2 — the Crossref key the references skill uses), status boxes unticked; **multiple citations:** if a claim carries more than one citation, split the PDF and the Verbatim into sub-bullets per author/year (`- Author (Year): ...`); **body-only Verbatim:** the Verbatim is quoted from the BODY of the work (with its body page), never from its abstract/highlights — if only the abstract states it, find the body passage that does, or mark `[NEEDS-AUTHOR]`; `academic-article-citation-audit` Test 3b FAILs abstract anchors) so the triangulation loop starts; never leave a new citation unregistered. **Living-list watch:** if the manuscript already has a built References section, any intro edit that adds/removes a citation makes that list stale — note "References re-check pendente (1 comando — `academic-article-references`)" in `<current-state>`. |
+| `<todo-dir>/` | **Before acting (IRON RULE from AGENTS.md):** scan for open tasks (🔲/⏳) that touch the Introduction or its citations; if a dependency is open, stop and surface it rather than proceeding on an assumption. | **`[NEEDS-AUTHOR]` items and post-audit author fixes become a to-do note**, one per task, using the repo's template and filename convention `YYYY-MM-DD - <section> - <task>.md` (the section name in the repo layout's language), frontmatter `type: todo / tema / status / priority`. Delegate up, not down: only essentially-human items (evidence choices, approvals, verification checkpoints) — never park work this skill can do itself. |
+| `<manuscript-dir>/` | Default location of the manuscript file for `audit`/`revise` (do not ask where the manuscript is). | `revise` overwrites **only the introduction section** there, per the backup rule below. |
+| `<current-state>` | Current state/handoff — where the paper stands (e.g. which sections exist → write-last discipline). | **After a completed work block** (delivered full-intro, audit report, revise pass), append/update the state: what was done, ledger verdict, open write-last watch items. House rule §5. |
+| `<search-dir>/Novelty funnel/<YYYY-MM-DD> - <topic>.md` | Optional, for the niche (Move 2): the counts of the novelty funnel (`academic-article-strategy` mode `novelty`, run by `academic-article-literature-search`) and the end-of-funnel works with their verdicts. A count enters the text only with its index, date and terms, copied from the note, and the gap is argued from the closest (`adjacent`) works, never from a zero count. | Nothing. |
+| `<resources>` | Notebook URLs (e.g. NotebookLM), editorials, aims-&-scope links (venue calibration sources). | Add newly used external resources (e.g. an editorial consulted for calibration). |
+| `<references-dir>/` | Source PDFs + reading notes in the author's notes system (profile `corpus.notes_system`; the corpus behind the literature map; no `.bib` required). | Nothing (`academic-article-literature-search` delivers the PDFs it finds into it). |
+
+## Overwrite & backup — THE REPO CONVENTION WINS
+
+In a standardised repo, follow `AGENTS.md` §4 (which supersedes this skill's older same-folder convention):
+- Overwrite the source file by default; **offer once** to save a backup first.
+- Backup goes to **`<archive-dir>/`**, named **`YYYY_MM_DD - <file name>`** (date + the *file's* name — not the article title, which collides when two files are backed up the same day). Example: `2026_07_11 - Manuscript.md`.
+- Exception unchanged: read-only/test files are never overwritten.
+
+**Fallback (non-standardised workspace only):** the older behaviour in `revise_mode_protocol.md` § Writing the result (same-folder backup) applies only when there is no `<archive-dir>/` convention to defer to.
+
+## Language & format discipline (house rules §2/§7)
+Anything this skill writes *into the repo* (to-do notes, current-state updates, ledger entries) is in the repository layout's language (profile `repo_layout.language`), plain Markdown + YAML frontmatter, `[[wikilinks]]` between notes, callouts for emphasis — Obsidian **Bases**-compatible (no Dataview), no `file://` links. The manuscript prose this skill produces stays in the profile's `prose_language`. Same two channels as ever; the repo files are governance.
+
+## Degradation
+Absence of a standardised repo NEVER blocks this skill (composability contract): without one, it elicits inputs conversationally, uses any reference list the author supplies for `--references`, and applies its own fallback backup convention. Interop is an amplifier, not a dependency.

@@ -1,0 +1,27 @@
+# style_contract.toml — your house style. Neutral by default: nothing personal is enforced.
+# Severity: WARN (advisory) or FAIL (blocks delivery). See presets/style-plain-strict for a
+# strict example (full stops and commas only, literal register).
+[punctuation]
+mode = "neutral"        # neutral | no-dashes | full-stops-commas
+severity = "WARN"
+
+[banned_words]
+severity = "WARN"       # generic AI-typical words (delve, crucial, navigate, ...)
+extra = []              # your own additions, lower case
+
+[plain_register]
+severity = "WARN"       # intensifier and metaphor density per 1000 words
+intensifiers_warn = 8.0
+intensifiers_fail = 12.0
+metaphors_warn = 3.0
+metaphors_fail = 6.0
+
+[clarity]
+clause_chain_severity = "WARN"   # sentences chaining three or more comma-joined clauses
+
+[spelling]
+variant = "en-GB"       # en-GB | en-US
+ise_ize = "ise"         # ise | ize | either (en-GB only)
+
+[delivery]
+one_paragraph_per_line = true    # manuscript prose is never hard-wrapped

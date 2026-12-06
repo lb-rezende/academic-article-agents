@@ -1,0 +1,16 @@
+# paths.toml — where your material lives. Absolute paths are personal; this file never
+# leaves your machine.
+[repo_layout]
+# File and folder names of an article repository (academic-article-repo). Copy the block of
+# presets/repo-layout-en or presets/repo-layout-pt-BR, or name them yourself.
+language = "en"
+
+[corpus]
+own_publications = ""   # folder with PDFs of your published papers (voice profiles)
+pdf_root = ""           # default PDF folder of an article repo, relative to the repo
+notes_system = "none"   # none | obsidian | zotero | other
+
+[integrations]
+# Optional local sources the skills may read, e.g. a notes library whose front matter was
+# verified against Crossref:
+# notes_library = { path = "", filename_glob = "<Surname>*<year>*.md", label = "", books_path = "" }

@@ -1,0 +1,28 @@
+# Preset: plain, strict style. Contributed by the original author of this skill family as a
+# suggestion, not a standard: full stops and commas only in running prose, a literal register
+# (no intensifiers, no metaphors), no AI-typical words, and strict reader clarity. Every rule
+# is enforced as FAIL. Adopt it whole, in part, or not at all during onboarding.
+[punctuation]
+mode = "full-stops-commas"
+severity = "FAIL"
+
+[banned_words]
+severity = "FAIL"
+extra = []
+
+[plain_register]
+severity = "FAIL"
+intensifiers_warn = 8.0
+intensifiers_fail = 12.0
+metaphors_warn = 3.0
+metaphors_fail = 6.0
+
+[clarity]
+clause_chain_severity = "FAIL"
+
+[spelling]
+variant = "en-GB"
+ise_ize = "ise"
+
+[delivery]
+one_paragraph_per_line = true

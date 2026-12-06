@@ -1,0 +1,4 @@
+# Only for maintainers who publish a fork. Copy to profile/release_denylist.txt and list,
+# one per line, the terms that must never reach GitHub: your e-mail, your user name, the names
+# of private folders, unpublished manuscript titles, informant or project code names.
+# Case-insensitive. tools/release_check.py fails on any hit.

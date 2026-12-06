@@ -1,0 +1,35 @@
+# Whitelist: ignore everything at the root, then allow only the public engine.
+# Anything personal (the author profile, private golds, per-skill history, local tools)
+# stays out even if it sits inside an allowed folder. tools/release_check.py double-checks.
+/*
+
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/README.pt-BR.md
+!/LICENSE
+!/CHANGELOG.md
+!/VERSION
+!/install.py
+!/.github/
+!/.githooks/
+
+!/tools/
+/tools/local/
+
+!/.agents/
+/.agents/*
+!/.agents/skills/
+/.agents/skills/*
+!/.agents/skills/academic-article-*/
+
+# Private parts inside the public skills
+/.agents/skills/academic-article-profile/profile/
+/.agents/skills/academic-article-*/CHANGELOG.md
+
+# Never
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini

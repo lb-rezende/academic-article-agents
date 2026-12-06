@@ -1,0 +1,28 @@
+name: Procedure improvement
+description: A better way to write, plan or audit a section, a missing check, or a rule that does not hold.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: "**Do not paste manuscript text or anything from your profile.** Invented examples are welcome."
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Skill
+      options: [profile, repo, introduction, literature-review, methodology, results-discussion, conclusion, abstract, references, citation-audit, data-audit, reader-audit, the whole family]
+    validations: {required: true}
+  - type: textarea
+    id: today
+    attributes:
+      label: What the skill does today
+    validations: {required: true}
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What it should do instead
+    validations: {required: true}
+  - type: textarea
+    id: source
+    attributes:
+      label: Source or evidence
+      description: A methods book, an editorial, a journal guide, or your experience with reviewers.

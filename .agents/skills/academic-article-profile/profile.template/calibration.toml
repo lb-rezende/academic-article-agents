@@ -1,0 +1,15 @@
+# calibration.toml — numeric thresholds per section, measured on papers from YOUR target
+# journals (onboarding mode `calibrate`). Empty sections keep each checker's built-in,
+# literature-based defaults. Record where every number came from.
+[provenance]
+measured_on = []        # e.g. ["Author 2023, Journal X", ...]
+date = ""
+
+# [introduction]
+# proportion_pass = [10.0, 15.0]   # % of manuscript words
+# proportion_warn = [7.0, 18.0]
+# words_window = [400, 1200]       # used when the manuscript length is unknown
+# max_paragraphs = 9              # ceiling, from your journals; the floor (4, one per CARS function) is the method's
+# reference_count = [8, 30]
+# recency_newest_max_age = 3       # years
+# recency_median_max_age = 10

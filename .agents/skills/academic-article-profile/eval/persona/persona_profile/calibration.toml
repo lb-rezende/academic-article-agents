@@ -1,0 +1,39 @@
+# calibration.toml — proposed by academic-article-profile scripts/calibrate.py.
+# Review with the author before writing it into profile/calibration.toml.
+[provenance]
+measured_on = ["Abara, Novak and Sato 2024, Journal of Clinical Teaching in Nursing (synthetic)", "Castillo and Rahman 2023, Journal of Clinical Teaching in Nursing (synthetic)", "Eriksen, Park and Tembo 2025, Nursing Learning Review (synthetic)", "Hoshino and Mbeki 2024, Journal of Clinical Teaching in Nursing (synthetic)"]
+date = "2026-12-04"
+method = "calibrate.py: PASS = observed range +/-10%, WARN/FAIL = +/-30%"
+
+[introduction]
+proportion_pass = [10.0, 20.5]
+proportion_warn = [8.0, 24.0]
+words_window = [200, 650]
+max_paragraphs = 6
+reference_count = [8, 29]
+recency_newest_max_age = 5
+recency_median_max_age = 10
+
+[literature-review]
+proportion_pass = [16.5, 24.5]
+proportion_fail_outside = [13.0, 29.0]
+words_window = [350, 750]
+
+[methodology]
+proportion_pass = [16.0, 25.0]
+proportion_warn = [12.0, 30.0]
+words_window = [350, 650]
+
+[results-discussion]
+fused_proportion_pass = [34.5, 45.5]
+fused_proportion_warn = [27.0, 54.0]
+separate_proportion_pass = [14.0, 25.5]
+separate_proportion_warn = [11.0, 30.0]
+
+[conclusion]
+proportion_pass = [4.0, 8.5]
+proportion_warn = [3.0, 10.0]
+
+[abstract]
+title_chars_max = 120
+title_words = [10, 17]

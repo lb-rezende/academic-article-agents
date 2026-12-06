@@ -1,0 +1,4 @@
+[
+ {"id": "https://openalex.org/V1", "doi": "https://doi.org/10.5555/jfe.2023.0001", "title": "Fatigue cracking in welded steel decks", "publication_date": "2023-03-01", "type": "article", "cited_by_count": 30, "biblio": {"first_page": "1", "last_page": "14"}, "authorships": [{"author": {"display_name": "Kade Lorne"}}], "open_access": {"oa_url": null}},
+ {"id": "https://openalex.org/V2", "doi": "https://doi.org/10.5555/jfe.2024.0002", "title": "Corrosion of reinforcement in coastal car parks", "publication_date": "2024-05-01", "type": "article", "cited_by_count": 12, "biblio": {"first_page": "15", "last_page": "29"}, "authorships": [{"author": {"display_name": "Moro Nash"}}], "open_access": {"oa_url": null}}
+]

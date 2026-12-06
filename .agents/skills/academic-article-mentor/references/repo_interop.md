@@ -1,0 +1,21 @@
+# Repository interop
+
+The mentor reads the article repository and writes two files in it: the mentoring log and the roadmap.
+
+| Role | Layout names (en / pt-BR) | The mentor |
+|---|---|---|
+| `<mentoring-log>` | `07 - MENTORING.md` / `07 - ORIENTACAO.md` (profile `paths.toml repo_layout.mentoring_log`; when the profile does not name it, the name follows the layout's language) | reads and writes |
+| `<roadmap>` | `08 - ROADMAP.md` / `08 - ROTEIRO.md` (profile `paths.toml repo_layout.roadmap`; same rule) | writes after the author approves it (mode `roadmap`); `roadmap-check --write` updates the statuses the tests prove |
+| `<strategy>`, `<current-state>`, the manuscript, the plan file, the ledgers, `<todo-dir>`, the search, package and rounds folders | as the layout names them | reads only, through `next_step.py` (`mentor_map.py where`) and the roadmap's tests |
+
+**Creating the log.** `academic-article-repo` owns the template (`templates/en/mentoring_log.md`, `templates/pt-BR/mentoring_log.md`) and creates the log at `init`. In a repository made before the log existed, `mentor_map.py log-init <root>` runs `scaffold.py add --file mentoring_log`, which writes it from the template and never overwrites an existing file. The repository audit treats a missing log as a NOTE, not a problem.
+
+**Format.** Front matter: `type: mentoring-log` (`orientacao`), `level:` (`nivel:`; beginner / intermediate / experienced, or iniciante / intermediario / experiente; empty allowed), `updated:` YYYY-MM-DD. Sections `## Open questions` (`## Perguntas em aberto`) and `## Sessions` (`## Sessões`). The entry format is in `mentoring_protocol.md` §4. `mentor_map.py log-check` reports: LOG-FRONT, LOG-TYPE, LOG-LEVEL, SECTION-MISSING, SESSION-HEADING and SESSION-FIELD as FAIL; LOG-UPDATED, QUESTION-FORMAT, SESSION-ORDER and CHECK-RESULT as WARN.
+
+**Who else reads it.** `next_step.py` (mode `next` of `academic-article-repo`) counts the open questions in an INFO line. The author reads and edits it freely; the mentor keeps the structure.
+
+**The roadmap.** `academic-article-repo` owns the format and the template (`templates/en/roadmap.md`, `templates/pt-BR/roadmap.md`, created by `init`; `scaffold.py add --file roadmap` in an older repository; the audit treats a missing roadmap as a NOTE) and the code that reads it (`scripts/roadmap.py`). Front matter: `type: roadmap` (`roteiro`), `version` (a whole number), `approved` and `checked` (YYYY-MM-DD), the article's choices (`paper_type`, `search_level`, `review_type`, `appraisal`, `screening_tool`, `data`, `litreview`, `rd_structure`, `requires`, `decision`), `updated`. One section per step, `## 1 — Profile` to `## 15 — Revision after the journal's reviews` (`## 1 — Perfil` ...), each with the table `| id | Activity | Origin | By | Where | Done when | Status | Date |` (`| id | Atividade | Origem | Por | Onde | Feito quando | Situação | Data |`). Origin `catalogue` (`catálogo`) for an activity of a card, `article` (`artigo`) for one of this article, whose id is `article.<name>`. By: `<skill> <mode>` or `author`. Status `done`, `in-progress`, `to-do`, `n/a` (`feito`, `em-andamento`, `a-fazer`, `não-se-aplica`). A last section `## Revisions` (`## Revisões`), newest first, `- YYYY-MM-DD — v<n> — <what changed and why>`. `mentor_map.py roadmap-check` reports RM-FRONT, RM-TYPE, RM-DATE, RM-VERSION, RM-CHOICE, RM-SECTION, RM-SECTION-MISSING, RM-SECTION-ORDER, RM-TABLE, RM-ROW, RM-ID, RM-ID-DUP, RM-STATUS, RM-ORIGIN, RM-TEST, RM-REVISIONS and RM-CATALOGUE as FAIL; RM-STEP, RM-STALE, RM-REVISION-FORMAT, RM-REVISION-ORDER, CHOICE-CHANGED and DISAGREE as WARN; RM-DRAFT, REVISION-ADDS, REVISION-DROPS and AUTHOR-OPEN as NOTE.
+
+**Who else reads the roadmap.** `next_step.py` counts its open activities in an INFO line and holds its NEXT step to the roadmap's first open activity a file can prove, when that comes earlier: the two never disagree on the open step. An open `author` activity is counted ("yours to mark") but does not hold the path back.
+
+**What it is not.** Not the current state (that is `<current-state>`, the handoff between work sessions), not a to-do list (tasks that need the human go to `<todo-dir>`), not a place for decisions about the article (they go where their skill records them). It records what the author learned and decided about the path.

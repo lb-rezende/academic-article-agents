@@ -1,0 +1,13 @@
+# venues.toml — the journals you write for. Each entry may name the reference style pack
+# used by academic-article-references.
+domain_preset = ""      # e.g. "domain-project-management" (folder under presets/)
+
+# [[journals]]
+# name = "International Journal of Project Management"
+# short = "IJPM"
+# style_pack = "elsevier-harvard"   # or apa7, sage-apa, emerald-harvard, aom, chicago-ad, asce, springer-basic, abnt, ieee, vancouver, mdpi
+# abstract_words = 250
+# structured_abstract = false
+# abstract_headings = ["Background", "Methods", "Results", "Conclusions"]   # only for a
+#                     # structured abstract, in order; omitted = the Emerald set
+#                     # (Purpose / Design/methodology/approach / Findings / Originality)

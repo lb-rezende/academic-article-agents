@@ -1,0 +1,25 @@
+# Persona: neutral house style (no preset taken), US spelling.
+[punctuation]
+mode = "neutral"
+severity = "WARN"
+
+[banned_words]
+severity = "WARN"
+extra = []
+
+[plain_register]
+severity = "WARN"
+intensifiers_warn = 8.0
+intensifiers_fail = 12.0
+metaphors_warn = 3.0
+metaphors_fail = 6.0
+
+[clarity]
+clause_chain_severity = "WARN"
+
+[spelling]
+variant = "en-US"
+ise_ize = "ize"
+
+[delivery]
+one_paragraph_per_line = true

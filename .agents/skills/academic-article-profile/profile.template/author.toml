@@ -1,0 +1,15 @@
+# author.toml — who is writing. Filled by the onboarding mode of academic-article-profile.
+schema_version = 1
+status = "template"            # template -> partial -> complete (set by onboarding)
+name = ""                      # optional; never sent anywhere
+field = ""                     # research field, e.g. "Project Management"
+prose_language = "en-GB"       # en-GB | en-US (manuscript prose)
+conversation_language = "en"   # language the skills use with you (en, pt-BR, es, ...)
+# experience_level = "beginner" # beginner | intermediate | experienced: how much
+                               # academic-article-mentor explains; unset = it asks you
+
+[vocabulary]
+field_terms = []   # words so common in your field that they never show an answer echoes the
+                   # question (the words of `field` are added), e.g. ["patient", "care"]
+units = []         # what your studies count, singular, e.g. ["midwife", "ward", "lesson"];
+                   # added to the sample and finding counts the checkers recognise

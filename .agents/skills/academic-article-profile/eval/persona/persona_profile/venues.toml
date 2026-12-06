@@ -1,0 +1,23 @@
+# Persona: two invented journals (no real journal is described here).
+domain_preset = ""
+
+[[journals]]
+name = "Journal of Clinical Teaching in Nursing"
+short = "JCTN"
+publisher = "invented"
+style_pack = "apa7"
+abstract_words = 250
+structured_abstract = true
+abstract_headings = ["Background", "Methods", "Results", "Conclusions"]
+keywords = [3, 6]
+prose_language = "en-US"
+
+[[journals]]
+name = "Nursing Learning Review"
+short = "NLR"
+publisher = "invented"
+style_pack = "vancouver"
+abstract_words = 200
+structured_abstract = false
+keywords = [4, 8]
+prose_language = "en-US"

@@ -1,0 +1,12 @@
+# Synthetic persona for the phase 7 end-to-end test (fictional; not a real person).
+# A nursing-education researcher, writing in US English, for two invented journals.
+schema_version = 1
+status = "complete"
+name = ""
+field = "Nursing education"
+prose_language = "en-US"
+conversation_language = "en"
+
+[vocabulary]
+field_terms = ["nurse", "nurses", "patient", "patients", "clinical", "student", "students"]
+units = ["preceptor", "placement", "simulation"]

@@ -1,0 +1,924 @@
+{
+ "results": [
+  {
+   "id": "https://openalex.org/W1",
+   "doi": "https://doi.org/10.5555/jsps.2018.0001",
+   "title": "Office layout and team mood in co-located software firms",
+   "publication_year": 2018,
+   "publication_date": "2018-03-01",
+   "type": "article",
+   "language": "en",
+   "cited_by_count": 10,
+   "referenced_works_count": 31,
+   "is_retracted": false,
+   "primary_location": {
+    "source": {
+     "display_name": "Journal of Synthetic Project Studies",
+     "issn_l": "0000-0001",
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false
+    }
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Ada Brandt"
+     }
+    }
+   ],
+   "abstract_inverted_index": {
+    "We": [
+     0
+    ],
+    "surveyed": [
+     1
+    ],
+    "office": [
+     2
+    ],
+    "workers": [
+     3
+    ],
+    "about": [
+     4
+    ],
+    "layout": [
+     5
+    ],
+    "preferences.": [
+     6
+    ]
+   },
+   "open_access": {
+    "oa_url": null
+   },
+   "referenced_works": []
+  },
+  {
+   "id": "https://openalex.org/W2",
+   "doi": "https://doi.org/10.5555/jsps.2019.0002",
+   "title": "Onboarding newcomers to distributed project teams: a multiple case study",
+   "publication_year": 2019,
+   "publication_date": "2019-03-01",
+   "type": "article",
+   "language": "en",
+   "cited_by_count": 20,
+   "referenced_works_count": 32,
+   "is_retracted": false,
+   "primary_location": {
+    "source": {
+     "display_name": "Journal of Synthetic Project Studies",
+     "issn_l": "0000-0001",
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false
+    }
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Lin Xu"
+     }
+    }
+   ],
+   "abstract_inverted_index": {
+    "Six": [
+     0
+    ],
+    "distributed": [
+     1
+    ],
+    "project": [
+     2
+    ],
+    "teams": [
+     3
+    ],
+    "were": [
+     4
+    ],
+    "followed": [
+     5
+    ],
+    "during": [
+     6
+    ],
+    "the": [
+     7
+    ],
+    "onboarding": [
+     8
+    ],
+    "of": [
+     9
+    ],
+    "newcomers.": [
+     10
+    ]
+   },
+   "open_access": {
+    "oa_url": null
+   },
+   "referenced_works": []
+  },
+  {
+   "id": "https://openalex.org/W3",
+   "doi": "https://doi.org/10.5555/jsps.2020.0003",
+   "title": "Structured onboarding and time to productivity in remote project teams",
+   "publication_year": 2020,
+   "publication_date": "2020-03-01",
+   "type": "article",
+   "language": "en",
+   "cited_by_count": 30,
+   "referenced_works_count": 33,
+   "is_retracted": false,
+   "primary_location": {
+    "source": {
+     "display_name": "Remote Work Review (synthetic)",
+     "issn_l": "0000-0002",
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false
+    }
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Tomas Hoshino"
+     }
+    }
+   ],
+   "abstract_inverted_index": {
+    "A": [
+     0
+    ],
+    "field": [
+     1
+    ],
+    "study": [
+     2
+    ],
+    "of": [
+     3
+    ],
+    "41": [
+     4
+    ],
+    "remote": [
+     5
+    ],
+    "project": [
+     6
+    ],
+    "teams": [
+     7
+    ],
+    "measured": [
+     8
+    ],
+    "time": [
+     9
+    ],
+    "to": [
+     10
+    ],
+    "productivity": [
+     11
+    ],
+    "after": [
+     12
+    ],
+    "structured": [
+     13
+    ],
+    "onboarding.": [
+     14
+    ]
+   },
+   "open_access": {
+    "oa_url": null
+   },
+   "referenced_works": [
+    "https://openalex.org/W2",
+    "https://openalex.org/W13",
+    "https://openalex.org/W14"
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4",
+   "doi": "https://doi.org/10.5555/jsps.2021.0004",
+   "title": "Why onboarding matters: a viewpoint",
+   "publication_year": 2021,
+   "publication_date": "2021-03-01",
+   "type": "article",
+   "language": "en",
+   "cited_by_count": 40,
+   "referenced_works_count": 34,
+   "is_retracted": false,
+   "primary_location": {
+    "source": {
+     "display_name": "Journal of Synthetic Project Studies",
+     "issn_l": "0000-0001",
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false
+    }
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Eva Holm"
+     }
+    }
+   ],
+   "abstract_inverted_index": {
+    "This": [
+     0
+    ],
+    "viewpoint": [
+     1
+    ],
+    "argues": [
+     2
+    ],
+    "that": [
+     3
+    ],
+    "onboarding": [
+     4
+    ],
+    "deserves": [
+     5
+    ],
+    "more": [
+     6
+    ],
+    "attention.": [
+     7
+    ]
+   },
+   "open_access": {
+    "oa_url": null
+   },
+   "referenced_works": []
+  },
+  {
+   "id": "https://openalex.org/W5",
+   "doi": "https://doi.org/10.5555/jsps.2022.0005",
+   "title": "Mentoring remote newcomers in project-based organisations",
+   "publication_year": 2022,
+   "publication_date": "2022-03-01",
+   "type": "article",
+   "language": "en",
+   "cited_by_count": 50,
+   "referenced_works_count": 35,
+   "is_retracted": false,
+   "primary_location": {
+    "source": {
+     "display_name": "Remote Work Review (synthetic)",
+     "issn_l": "0000-0002",
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false
+    }
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Nia Mbeki"
+     }
+    }
+   ],
+   "abstract_inverted_index": {
+    "Interviews": [
+     0
+    ],
+    "with": [
+     1
+    ],
+    "mentors": [
+     2
+    ],
+    "in": [
+     3
+    ],
+    "project-based": [
+     4
+    ],
+    "organisations": [
+     5
+    ],
+    "about": [
+     6
+    ],
+    "remote": [
+     7
+    ],
+    "newcomers.": [
+     8
+    ]
+   },
+   "open_access": {
+    "oa_url": null
+   },
+   "referenced_works": [
+    "https://openalex.org/W3"
+   ]
+  },
+  {
+   "id": "https://openalex.org/W6",
+   "doi": "https://doi.org/10.5555/jsps.2023.0006",
+   "title": "Buddy systems and newcomer retention in virtual project teams",
+   "publication_year": 2023,
+   "publication_date": "2023-03-01",
+   "type": "article",
+   "language": "en",
+   "cited_by_count": 60,
+   "referenced_works_count": 36,
+   "is_retracted": false,
+   "primary_location": {
+    "source": {
+     "display_name": "Journal of Synthetic Project Studies",
+     "issn_l": "0000-0001",
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false
+    }
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Kai Ilunga"
+     }
+    }
+   ],
+   "abstract_inverted_index": {
+    "A": [
+     0
+    ],
+    "panel": [
+     1
+    ],
+    "of": [
+     2
+    ],
+    "18": [
+     3
+    ],
+    "virtual": [
+     4
+    ],
+    "project": [
+     5
+    ],
+    "teams": [
+     6
+    ],
+    "links": [
+     7
+    ],
+    "buddy": [
+     8
+    ],
+    "systems": [
+     9
+    ],
+    "to": [
+     10
+    ],
+    "newcomer": [
+     11
+    ],
+    "retention.": [
+     12
+    ]
+   },
+   "open_access": {
+    "oa_url": null
+   },
+   "referenced_works": [
+    "https://openalex.org/W3"
+   ]
+  },
+  {
+   "id": "https://openalex.org/W7",
+   "doi": "https://doi.org/10.5555/jsps.2024.0007",
+   "title": "Video conferencing fatigue among students",
+   "publication_year": 2024,
+   "publication_date": "2024-03-01",
+   "type": "article",
+   "language": "en",
+   "cited_by_count": 70,
+   "referenced_works_count": 37,
+   "is_retracted": false,
+   "primary_location": {
+    "source": {
+     "display_name": "Remote Work Review (synthetic)",
+     "issn_l": "0000-0002",
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false
+    }
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Sara Park"
+     }
+    }
+   ],
+   "abstract_inverted_index": {
+    "Students": [
+     0
+    ],
+    "reported": [
+     1
+    ],
+    "fatigue": [
+     2
+    ],
+    "after": [
+     3
+    ],
+    "long": [
+     4
+    ],
+    "video": [
+     5
+    ],
+    "lectures.": [
+     6
+    ]
+   },
+   "open_access": {
+    "oa_url": null
+   },
+   "referenced_works": []
+  },
+  {
+   "id": "https://openalex.org/W8",
+   "doi": "https://doi.org/10.5555/jsps.2019.0008",
+   "title": "Documentation practices that shorten onboarding in agile projects",
+   "publication_year": 2019,
+   "publication_date": "2019-03-01",
+   "type": "article",
+   "language": "en",
+   "cited_by_count": 80,
+   "referenced_works_count": 38,
+   "is_retracted": false,
+   "primary_location": {
+    "source": {
+     "display_name": "Journal of Synthetic Project Studies",
+     "issn_l": "0000-0001",
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false
+    }
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Gus Wolde"
+     }
+    }
+   ],
+   "abstract_inverted_index": {
+    "An": [
+     0
+    ],
+    "experiment": [
+     1
+    ],
+    "with": [
+     2
+    ],
+    "120": [
+     3
+    ],
+    "developers": [
+     4
+    ],
+    "measured": [
+     5
+    ],
+    "onboarding": [
+     6
+    ],
+    "time": [
+     7
+    ],
+    "under": [
+     8
+    ],
+    "two": [
+     9
+    ],
+    "documentation": [
+     10
+    ],
+    "practices.": [
+     11
+    ]
+   },
+   "open_access": {
+    "oa_url": null
+   },
+   "referenced_works": []
+  },
+  {
+   "id": "https://openalex.org/W9",
+   "doi": "https://doi.org/10.5555/jsps.2015.0009",
+   "title": "Early notes on project team induction",
+   "publication_year": 2015,
+   "publication_date": "2015-03-01",
+   "type": "article",
+   "language": "en",
+   "cited_by_count": 90,
+   "referenced_works_count": 39,
+   "is_retracted": false,
+   "primary_location": {
+    "source": {
+     "display_name": "Journal of Synthetic Project Studies",
+     "issn_l": "0000-0001",
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false
+    }
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Ola Gallo"
+     }
+    }
+   ],
+   "abstract_inverted_index": {
+    "An": [
+     0
+    ],
+    "early": [
+     1
+    ],
+    "account": [
+     2
+    ],
+    "of": [
+     3
+    ],
+    "how": [
+     4
+    ],
+    "project": [
+     5
+    ],
+    "teams": [
+     6
+    ],
+    "induct": [
+     7
+    ],
+    "new": [
+     8
+    ],
+    "members.": [
+     9
+    ]
+   },
+   "open_access": {
+    "oa_url": null
+   },
+   "referenced_works": []
+  },
+  {
+   "id": "https://openalex.org/W10",
+   "doi": "https://doi.org/10.5555/jsps.2020.0010",
+   "title": "Editorial: the remote turn",
+   "publication_year": 2020,
+   "publication_date": "2020-03-01",
+   "type": "editorial",
+   "language": "en",
+   "cited_by_count": 100,
+   "referenced_works_count": 40,
+   "is_retracted": false,
+   "primary_location": {
+    "source": {
+     "display_name": "Journal of Synthetic Project Studies",
+     "issn_l": "0000-0001",
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false
+    }
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Eva Holm"
+     }
+    }
+   ],
+   "abstract_inverted_index": {
+    "Editorial.": [
+     0
+    ]
+   },
+   "open_access": {
+    "oa_url": null
+   },
+   "referenced_works": []
+  },
+  {
+   "id": "https://openalex.org/W11",
+   "doi": "https://doi.org/10.5555/jsps.2021.0011",
+   "title": "Onboarding speed in remote project teams: a large-sample study",
+   "publication_year": 2021,
+   "publication_date": "2021-03-01",
+   "type": "article",
+   "language": "en",
+   "cited_by_count": 110,
+   "referenced_works_count": 41,
+   "is_retracted": true,
+   "primary_location": {
+    "source": {
+     "display_name": "Remote Work Review (synthetic)",
+     "issn_l": "0000-0002",
+     "is_in_doaj": true,
+     "is_core": true,
+     "is_suspected_hijacked": false
+    }
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Rui Castillo"
+     }
+    }
+   ],
+   "abstract_inverted_index": {
+    "A": [
+     0
+    ],
+    "survey": [
+     1
+    ],
+    "of": [
+     2
+    ],
+    "2,000": [
+     3
+    ],
+    "remote": [
+     4
+    ],
+    "project": [
+     5
+    ],
+    "members": [
+     6
+    ],
+    "on": [
+     7
+    ],
+    "onboarding": [
+     8
+    ],
+    "speed.": [
+     9
+    ]
+   },
+   "open_access": {
+    "oa_url": null
+   },
+   "referenced_works": []
+  },
+  {
+   "id": "https://openalex.org/W12",
+   "doi": "https://doi.org/10.5555/jsps.2022.0012",
+   "title": "Remote onboarding excellence in global projects",
+   "publication_year": 2022,
+   "publication_date": "2022-03-01",
+   "type": "article",
+   "language": "en",
+   "cited_by_count": 120,
+   "referenced_works_count": 42,
+   "is_retracted": false,
+   "primary_location": {
+    "source": {
+     "display_name": "Global Journal of Project Sciences (synthetic)",
+     "issn_l": "0000-0003",
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": true
+    }
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Dee Yilmaz"
+     }
+    }
+   ],
+   "abstract_inverted_index": {
+    "We": [
+     0
+    ],
+    "show": [
+     1
+    ],
+    "remote": [
+     2
+    ],
+    "onboarding": [
+     3
+    ],
+    "excellence": [
+     4
+    ],
+    "in": [
+     5
+    ],
+    "global": [
+     6
+    ],
+    "projects.": [
+     7
+    ]
+   },
+   "open_access": {
+    "oa_url": null
+   },
+   "referenced_works": []
+  },
+  {
+   "id": "https://openalex.org/W13",
+   "doi": "https://doi.org/10.5555/jsps.2012.0013",
+   "title": "Socialisation tactics for project newcomers",
+   "publication_year": 2012,
+   "publication_date": "2012-03-01",
+   "type": "article",
+   "language": "en",
+   "cited_by_count": 130,
+   "referenced_works_count": 43,
+   "is_retracted": false,
+   "primary_location": {
+    "source": {
+     "display_name": "Journal of Synthetic Project Studies",
+     "issn_l": "0000-0001",
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false
+    }
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Femi Oyelaran"
+     }
+    }
+   ],
+   "abstract_inverted_index": {
+    "Survey": [
+     0
+    ],
+    "of": [
+     1
+    ],
+    "socialisation": [
+     2
+    ],
+    "tactics": [
+     3
+    ],
+    "applied": [
+     4
+    ],
+    "to": [
+     5
+    ],
+    "project": [
+     6
+    ],
+    "newcomers": [
+     7
+    ],
+    "and": [
+     8
+    ],
+    "their": [
+     9
+    ],
+    "adjustment.": [
+     10
+    ]
+   },
+   "open_access": {
+    "oa_url": null
+   },
+   "referenced_works": []
+  },
+  {
+   "id": "https://openalex.org/W14",
+   "doi": "https://doi.org/10.5555/jsps.2016.0014",
+   "title": "Newcomer adjustment: a conceptual model",
+   "publication_year": 2016,
+   "publication_date": "2016-03-01",
+   "type": "article",
+   "language": "en",
+   "cited_by_count": 140,
+   "referenced_works_count": 44,
+   "is_retracted": false,
+   "primary_location": {
+    "source": {
+     "display_name": "Journal of Synthetic Project Studies",
+     "issn_l": "0000-0001",
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false
+    }
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Ines Varga"
+     }
+    }
+   ],
+   "abstract_inverted_index": {
+    "A": [
+     0
+    ],
+    "conceptual": [
+     1
+    ],
+    "model": [
+     2
+    ],
+    "of": [
+     3
+    ],
+    "newcomer": [
+     4
+    ],
+    "adjustment.": [
+     5
+    ]
+   },
+   "open_access": {
+    "oa_url": null
+   },
+   "referenced_works": []
+  },
+  {
+   "id": "https://openalex.org/W15",
+   "doi": "https://doi.org/10.5555/jsps.2023.0015",
+   "title": "Integração de novos membros em equipes remotas de projeto",
+   "publication_year": 2023,
+   "publication_date": "2023-03-01",
+   "type": "article",
+   "language": "pt",
+   "cited_by_count": 150,
+   "referenced_works_count": 45,
+   "is_retracted": false,
+   "primary_location": {
+    "source": {
+     "display_name": "Journal of Synthetic Project Studies",
+     "issn_l": "0000-0001",
+     "is_in_doaj": false,
+     "is_core": true,
+     "is_suspected_hijacked": false
+    }
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Ana Sato"
+     }
+    }
+   ],
+   "abstract_inverted_index": {
+    "Estudo": [
+     0
+    ],
+    "com": [
+     1
+    ],
+    "equipes": [
+     2
+    ],
+    "remotas": [
+     3
+    ],
+    "de": [
+     4
+    ],
+    "projeto.": [
+     5
+    ]
+   },
+   "open_access": {
+    "oa_url": null
+   },
+   "referenced_works": []
+  }
+ ]
+}

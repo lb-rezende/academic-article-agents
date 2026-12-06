@@ -1,0 +1,395 @@
+{
+ "results": [
+  {
+   "id": "https://openalex.org/W1",
+   "doi": "https://doi.org/10.5555/jctn.2021.0001",
+   "title": "Simulation debriefing and clinical judgment in final-year students",
+   "publication_date": "2021-03-01",
+   "type": "article",
+   "cited_by_count": 240,
+   "referenced_works_count": 40,
+   "biblio": {
+    "first_page": "101",
+    "last_page": "112"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Ada Brandt"
+     }
+    }
+   ],
+   "open_access": {
+    "oa_url": "https://example.org/w1"
+   }
+  },
+  {
+   "id": "https://openalex.org/W2",
+   "doi": "https://doi.org/10.5555/jctn.2024.0002",
+   "title": "Preceptor workload and feedback on placement",
+   "publication_date": "2024-06-01",
+   "type": "article",
+   "cited_by_count": 90,
+   "referenced_works_count": 35,
+   "biblio": {
+    "first_page": "20",
+    "last_page": "33"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Ines Varga"
+     }
+    }
+   ],
+   "open_access": {
+    "oa_url": null
+   }
+  },
+  {
+   "id": "https://openalex.org/W3",
+   "doi": "https://doi.org/10.5555/jctn.2025.0003",
+   "title": "Peer feedback during simulation",
+   "publication_date": "2025-02-01",
+   "type": "article",
+   "cited_by_count": 20,
+   "referenced_works_count": 30,
+   "biblio": {
+    "first_page": "1",
+    "last_page": "12"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Lin Xu"
+     }
+    }
+   ],
+   "open_access": {
+    "oa_url": null
+   }
+  },
+  {
+   "id": "https://openalex.org/W4",
+   "doi": "https://doi.org/10.5555/jctn.2023.0004",
+   "title": "Readiness for practice among new graduates: a cohort study",
+   "publication_date": "2023-01-15",
+   "type": "article",
+   "cited_by_count": 150,
+   "referenced_works_count": 42,
+   "biblio": {
+    "first_page": "40",
+    "last_page": "52"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Tomas Hoshino"
+     }
+    }
+   ],
+   "open_access": {
+    "oa_url": "https://example.org/w4"
+   }
+  },
+  {
+   "id": "https://openalex.org/W5",
+   "doi": "https://doi.org/10.5555/jctn.2019.0005",
+   "title": "A classic study outside the window",
+   "publication_date": "2019-05-01",
+   "type": "article",
+   "cited_by_count": 500,
+   "referenced_works_count": 50,
+   "biblio": {
+    "first_page": "1",
+    "last_page": "15"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Ola Gallo"
+     }
+    }
+   ],
+   "open_access": {
+    "oa_url": null
+   }
+  },
+  {
+   "id": "https://openalex.org/W6",
+   "doi": "https://doi.org/10.5555/jctn.2022.0006",
+   "title": "Editorial: Five years of the journal",
+   "publication_date": "2022-01-01",
+   "type": "editorial",
+   "cited_by_count": 60,
+   "referenced_works_count": 5,
+   "biblio": {
+    "first_page": "1",
+    "last_page": "3"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Eva Holm"
+     }
+    }
+   ],
+   "open_access": {
+    "oa_url": null
+   }
+  },
+  {
+   "id": "https://openalex.org/W7",
+   "doi": "https://doi.org/10.5555/jctn.2022.0007",
+   "title": "Simulation in nursing education: a systematic review",
+   "publication_date": "2022-05-01",
+   "type": "review",
+   "cited_by_count": 300,
+   "referenced_works_count": 120,
+   "biblio": {
+    "first_page": "1",
+    "last_page": "25"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Rui Castillo"
+     }
+    }
+   ],
+   "open_access": {
+    "oa_url": null
+   }
+  },
+  {
+   "id": "https://openalex.org/W8",
+   "doi": "https://doi.org/10.5555/jctn.2023.0008",
+   "title": "Corrigendum to Readiness for practice among new graduates",
+   "publication_date": "2023-06-01",
+   "type": "article",
+   "cited_by_count": 0,
+   "referenced_works_count": 0,
+   "biblio": {
+    "first_page": "60",
+    "last_page": "60"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Tomas Hoshino"
+     }
+    }
+   ],
+   "open_access": {
+    "oa_url": null
+   }
+  },
+  {
+   "id": "https://openalex.org/W9",
+   "doi": "https://doi.org/10.5555/jctn.2022.0009",
+   "title": "The author's own paper on debriefing",
+   "publication_date": "2022-09-01",
+   "type": "article",
+   "cited_by_count": 100,
+   "referenced_works_count": 38,
+   "biblio": {
+    "first_page": "70",
+    "last_page": "84"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Olav Quist"
+     }
+    }
+   ],
+   "open_access": {
+    "oa_url": null
+   }
+  },
+  {
+   "id": "https://openalex.org/W10",
+   "doi": "https://doi.org/10.5555/jctn.2022.0010",
+   "title": "A short report on placement hours",
+   "publication_date": "2022-10-01",
+   "type": "article",
+   "cited_by_count": 40,
+   "referenced_works_count": 12,
+   "biblio": {
+    "first_page": "90",
+    "last_page": "93"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Sara Park"
+     }
+    }
+   ],
+   "open_access": {
+    "oa_url": null
+   }
+  },
+  {
+   "id": "https://openalex.org/W11",
+   "doi": "https://doi.org/10.5555/jctn.2022.0011",
+   "title": "A rarely cited survey of clinical teachers",
+   "publication_date": "2022-04-01",
+   "type": "article",
+   "cited_by_count": 5,
+   "referenced_works_count": 33,
+   "biblio": {
+    "first_page": "100",
+    "last_page": "111"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Dee Yilmaz"
+     }
+    }
+   ],
+   "open_access": {
+    "oa_url": null
+   }
+  },
+  {
+   "id": "https://openalex.org/W12",
+   "doi": "https://doi.org/10.5555/jctn.2026.0012",
+   "title": "A paper from the current year",
+   "publication_date": "2026-02-01",
+   "type": "article",
+   "cited_by_count": 15,
+   "referenced_works_count": 30,
+   "biblio": {
+    "first_page": "1",
+    "last_page": "12"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Ana Sato"
+     }
+    }
+   ],
+   "open_access": {
+    "oa_url": null
+   }
+  },
+  {
+   "id": "https://openalex.org/W13",
+   "doi": "https://doi.org/10.5555/jctn.2025.0013",
+   "title": "Generative tools in clinical teaching: time to act",
+   "publication_date": "2025-03-01",
+   "type": "article",
+   "cited_by_count": 120,
+   "referenced_works_count": 8,
+   "biblio": {
+    "first_page": "1",
+    "last_page": "10"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Kai Ilunga"
+     }
+    }
+   ],
+   "open_access": {
+    "oa_url": null
+   }
+  },
+  {
+   "id": "https://openalex.org/W14",
+   "doi": "https://doi.org/10.5555/jctn.2023.0014",
+   "title": "Structured feedback forms on clinical placement: a mixed-methods study",
+   "publication_date": "2023-03-01",
+   "type": "article",
+   "cited_by_count": 160,
+   "referenced_works_count": 40,
+   "biblio": {
+    "first_page": "200",
+    "last_page": "214"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Nia Mbeki"
+     }
+    }
+   ],
+   "open_access": {
+    "oa_url": null
+   }
+  },
+  {
+   "id": "https://openalex.org/W15",
+   "doi": "https://doi.org/10.5555/jctn.2023.0015",
+   "title": "A third strong paper from the same year",
+   "publication_date": "2023-09-01",
+   "type": "article",
+   "cited_by_count": 120,
+   "referenced_works_count": 38,
+   "biblio": {
+    "first_page": "300",
+    "last_page": "312"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Gus Wolde"
+     }
+    }
+   ],
+   "open_access": {
+    "oa_url": null
+   }
+  },
+  {
+   "id": "https://openalex.org/W16",
+   "doi": "https://doi.org/10.5555/jctn.2024.0016",
+   "title": "Preceptor preparation: a call to action",
+   "publication_date": "2024-02-01",
+   "type": "article",
+   "cited_by_count": 80,
+   "referenced_works_count": 30,
+   "biblio": {
+    "first_page": "5",
+    "last_page": "16"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Femi Oyelaran"
+     }
+    }
+   ],
+   "open_access": {
+    "oa_url": null
+   }
+  },
+  {
+   "id": "https://openalex.org/W17",
+   "doi": "https://doi.org/10.5555/jctn.2024.0017",
+   "title": "Debriefing research in nursing: a review and research agenda",
+   "publication_date": "2024-04-01",
+   "type": "article",
+   "cited_by_count": 200,
+   "referenced_works_count": 90,
+   "biblio": {
+    "first_page": "1",
+    "last_page": "20"
+   },
+   "authorships": [
+    {
+     "author": {
+      "display_name": "Mia Rahman"
+     }
+    }
+   ],
+   "open_access": {
+    "oa_url": null
+   }
+  }
+ ]
+}

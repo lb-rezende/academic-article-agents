@@ -1,0 +1,15 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+*.yml text eol=lf
+*.txt text eol=lf
+*.csv text eol=lf
+.githooks/* text eol=lf
+VERSION text eol=lf
+LICENSE text eol=lf
+*.pdf binary
+*.xlsx binary
+*.xlsm binary
+*.docx binary
+*.png binary

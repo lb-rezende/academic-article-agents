@@ -1,0 +1,17 @@
+# Preset: thresholds used by the introduction checker. The bands come from writing guides
+# (see the introduction skill's references/cars_model.md); their discrimination was checked on
+# two published IJPM introductions, which pass, against a weak synthetic one, which is blocked.
+# Other sections are added as their checkers learn to read calibration.toml.
+[provenance]
+measured_on = ["Mok et al. 2015 (IJPM), discrimination check", "Cooke-Davies 2002 (IJPM), discrimination check"]
+source = "writing-guide bands, introduction skill references/cars_model.md"
+date = "2026-07-10"
+
+[introduction]
+proportion_pass = [10.0, 15.0]
+proportion_warn = [7.0, 18.0]
+words_window = [400, 1200]
+max_paragraphs = 9      # ceiling measured on 13 PM research articles 2021-2025 (Q3 + 10%, 2026-12-04); the floor, 4, is the method's and lives in the checker
+reference_count = [8, 30]
+recency_newest_max_age = 3
+recency_median_max_age = 10

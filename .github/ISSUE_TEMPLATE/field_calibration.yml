@@ -1,0 +1,28 @@
+name: Calibration for another field
+description: The defaults were measured on Project Management journals. Tell us what does not fit your field.
+labels: [calibration]
+body:
+  - type: markdown
+    attributes:
+      value: "Measurements from published papers are the most useful. **Do not attach the papers themselves** (copyright); list them by reference or DOI."
+  - type: input
+    id: field
+    attributes:
+      label: Field or discipline
+    validations: {required: true}
+  - type: textarea
+    id: venues
+    attributes:
+      label: Target journals
+    validations: {required: true}
+  - type: textarea
+    id: misfit
+    attributes:
+      label: What does not fit
+      description: e.g. section proportions, structure conventions, citation style, a check that fires on good papers from your field.
+    validations: {required: true}
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Papers measured (reference or DOI), what you measured, and the values.

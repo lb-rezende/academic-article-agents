@@ -1,0 +1,29 @@
+# Real Method Analyses — Reverse-Engineered Methods Sections (Ground Truth)
+
+What accepted PM papers actually do in their methods sections — including where they deviate from the template. Extracted 2026-07-10 from a corpus of highly cited project management papers (field ground truth). The deviations are the most instructive part: **the model is a floor, not a straitjacket** — auditors must not "correct" a deliberate deviation sustained by quality.
+
+---
+
+## 1. Singh et al. (2023, IJPM 41) — the modern quantitative archetype
+
+**Design:** survey, PBOs in Indian infrastructure; PLS-SEM. **Structure:** 3. Research methodology → 3.1 Data collection → 3.2 Measures → 3.3 Common method bias → 3.4 Non-response bias → 3.5 Endogeneity test → 3.6 Statistical analysis. **Moves observed:** M3 opens the section (India infrastructure context with cited figures) *before* any M1 sentence — context-first is a legitimate order. M2/M4 fused in "Data collection": unit of analysis declared with a citation, non-probabilistic sampling justified by a real constraint ("no database providing a list of all project companies in India"), targeted informants (middle/senior executives on actual projects), ethics handled as procedure (cover letter, anonymity, voluntariness), N-path fully reconciled (560 → 420 → 44 dropped for incompleteness → 376 valid). M5 as "Measures": every construct's scale cited with item counts and first/second-order structure. **The lesson:** three *named subsections for bias alone* (CMB with procedural + Harman + marker variable; non-response via Armstrong & Overton early/late; endogeneity via conceptualisation + Durbin–Wu–Hausman) — this is the current IJPM survey bar. M6 as a numbered four-step sequence (measurement model PLS-SEM → stepwise regression → SPSS Process mediation/moderation → NCA robustness), each step's tool justified. **Deviations from the template:** no explicit philosophy sentence (positivism implied, never named) — Onion layers surface as practice, not vocabulary. No M8. Approx. 12% of the manuscript.
+
+## 2. Müller & Turner (2010, IJPM 28) — the survey classic with a structural deviation
+
+**Design:** worldwide web survey, 400 usable responses; LDQ instrument. **Structure:** "2. Methodology" (concepts operationalized → 2.1 Questions → 2.2 Respondents) **and a separate "3. Analysis" section** that interleaves method steps with early results (ANOVA outcomes reported inside the analysis narration). **Moves observed:** M1 as operationalization — each construct mapped to a cited instrument (LDQ; Turner & Müller 10-dimension success measure; Crawford categorization). M2 with demographic profile *and* an honesty flag that became canonical: "a conventional response rate can not be calculated due to the snowball approach to sampling." CMB handled in 2010 vocabulary: Podsakoff-based mitigations (anonymity, two surveys on different servers with different layouts/scales) + an unrotated factor analysis whose outcome is reported in-methods ("mono source bias was therefore assumed not to be an issue") — reporting a *bias-check outcome* inside methods is legitimate; it is not results leakage. M6 as an explicit six-step explorative process, numbered. **Deviations:** the Analysis/Results boundary is porous by design (sections 3.1–3.4 narrate analysis and findings together). An auditor applying today's leakage rule verbatim would mis-flag a classic — judge the structure the paper declares. No software named (2010 norm), no ethics committee statement (2010 norm): both would WARN today, correctly.
+
+## 3. Mok, Shen & Yang (2015, IJPM 33) — the review-design archetype
+
+**Design:** systematic review + content analysis (85 papers on stakeholder management in mega construction projects). **Structure:** 3. Research methodology → 3.1 Paper retrieval → 3.2 Overview of selected publications → 3.3 Content analysis; research-framework flowchart (Fig. 1) with staged counts (354 → 85). **Moves observed:** review designs *transform* the moves — M2 becomes corpus retrieval (three explicit criteria; full Boolean string quoted; three databases named; timeframe justified by the field's start year), M4 becomes the two-stage filtering with cited precedent (Olander 2006; Yang et al. 2011), M6 becomes content analysis justified with methodology citations (Stemler; Krippendorff) and an adapted codebook with provenance (Laplume et al. 2008). A self-declared scope limitation inside the methodology. **Deviations:** no ethics (no human subjects — correctly N/A); "3.2 Overview" is borderline results-in-methods (publication counts/distributions) — accepted practice for reviews, where corpus description IS method. ~10% of the manuscript.
+
+---
+
+## Cross-cutting lessons (feed the editor's deviation awareness)
+
+1. **Context may open the section** (Singh) — M3-before-M1 is legitimate order.
+2. **Bias-check outcomes reported in-methods are not leakage** (Müller & Turner; Singh's "less than the threshold variance") — the leakage rule targets *findings about the RQ*, not verification outcomes.
+3. **Named subsections for bias** are the modern quant signature; their absence in a new survey manuscript is a real finding, not pedantry.
+4. **Review designs transform M2/M4/M6** into retrieval/filtering/synthesis — audit them against the transformed jobs, not the human-subjects checklist.
+5. **A staged-framework narration** (Kvale's seven interview stages, the SALSA review framework) works at PLS/PMJ level. When an author's voice profile uses it, preserve it, vary the connective tissue, and add the M8 positioning such accounts often miss.
+6. **Era calibration**: software versions, ethics statements and CMB apparatus hardened over time — audit a 2010 paper by 2010 norms, a new manuscript by today's.
+7. **Honesty reads as rigour** across all of them: uncalculable response rates, dropped responses, scope limits — stated plainly, never hidden.
