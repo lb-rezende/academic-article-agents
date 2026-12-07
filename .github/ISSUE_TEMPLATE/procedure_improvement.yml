@@ -9,7 +9,7 @@ body:
     id: skill
     attributes:
       label: Skill
-      options: [profile, repo, introduction, literature-review, methodology, results-discussion, conclusion, abstract, references, citation-audit, data-audit, reader-audit, the whole family]
+      options: [profile, mentor, repo, strategy, literature-search, introduction, literature-review, methodology, results-discussion, conclusion, abstract, references, citation-audit, data-audit, reader-audit, peer-review, submission, revision, the whole family]
     validations: {required: true}
   - type: textarea
     id: today

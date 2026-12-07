@@ -4,6 +4,29 @@ One version for the whole family of skills. Each release on GitHub carries the e
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the version numbers follow [Semantic Versioning](https://semver.org/): a change in the major number may need a profile migration, described in that version's entry.
 
+## [1.4.1] — 2026-12-07
+
+A user guide, in English and in Brazilian Portuguese, and small corrections.
+
+### Added
+
+- A user guide in `docs/en/` and `docs/pt-BR/`, 26 chapters in each language: the path of an article from the profile to the journal's decision, one chapter per skill with all its modes and the decisions its gates ask of you, a worked example with a fictional author, and reference chapters on the files of an article repository, what to say to call each skill and mode, a glossary, using the skills in another field, and common problems. `tools/test_guide.py` keeps the guide in step with the skills' teaching cards.
+- A worked example of the introduction's `revise` mode (`academic-article-introduction/examples/revise_mode_example.md`).
+
+### Changed
+
+- The READMEs link to the guide and carry links to the community, the repository and the author's Instagram.
+- The issue forms list all eighteen skills.
+- In the Brazilian Portuguese repository templates, the mentor is referred to in the masculine ("o mentor"), as in the README.
+
+### Fixed
+
+- The methodology skill named the literature search's method file by an older name; it now names the current files (`Literature review - *.md`, or `Revisão de literatura - *.md`) and still reads a file from an older search.
+
+### Profile
+
+- No change to the profile format; no migration needed.
+
 ## [1.4.0] — 2026-12-06
 
 First public release. Earlier versions were internal and are not published.

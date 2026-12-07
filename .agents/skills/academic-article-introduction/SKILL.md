@@ -2,7 +2,7 @@
 name: academic-article-introduction
 description: "Plans, writes and audits the INTRODUCTION with Swales' CARS model (territory, niche, occupation): the research question and the contribution set the thread of the whole paper, with proportions per move and the author's voice. Triggers: introdução, escrever introdução, revisar introdução, planejar introdução, gancho, lacuna, problematização, fio condutor, hook, golden thread, CARS, write my introduction, fix my intro."
 metadata:
-  version: "0.16.6"
+  version: "0.16.7"
   last_updated: "2026-12-06"
   status: active
   discipline_focus: "Project Management by default (presets); any field through the author profile"
@@ -251,7 +251,7 @@ The dossier explains the construction; the ledger checks it. They are complement
 - `references/` — `cars_model`, `hook_archetypes`, `literature_map_guide`, `problematization_taxonomy`, `occupation_guide`, `family_writing_standard` (vendored), `text_engineering` (introduction-specific), `golden_thread_validation`, `phrasebank_intro` (mined from the Academic Phrasebank; patterns to adapt, never verbatim), `advanced_frameworks` (Pasteur / Made-to-Stick / AMJ 3 questions / Hollenbeck consensus / Walsham / golden thread / Corley & Gioia contribution test), `sources_corpus` (provenance of the guidance), `verification_protocol` (three-tier critical evaluation + execution isolation), `revise_mode_protocol`, `plan_mode_protocol`, `repo_interop` (workspace contract with `academic-article-repo`), `reader_clarity_contract` (vendored, canonical in `academic-article-reader-audit`)
 - `scripts/` — `check_intro.py` (Tier 1 deterministic checker; stdlib only), `profile_loader.py` (vendored, canonical in `academic-article-profile`), `repo_probe.py` (vendored, canonical in `academic-article-repo`)
 - `templates/` — `introduction_skeleton`, `plan_block_template`, `synthesis_matrix_template`, `verification_ledger`, `construction_dossier`, `revision_changelog`
-- `examples/` — Project Management examples: `pm_full_intro_example`, `real_intro_analyses` (reverse-engineered intros of the 8 most-cited PM papers), `hook_gallery_pm`, `lit_map_synthesis_pm`, `move2_problematization_example`, `move3_occupation_example`, `intro_audit_example`, `construction_dossier_example`
+- `examples/` — Project Management examples: `pm_full_intro_example`, `real_intro_analyses` (reverse-engineered intros of the 8 most-cited PM papers), `hook_gallery_pm`, `lit_map_synthesis_pm`, `move2_problematization_example`, `move3_occupation_example`, `intro_audit_example`, `revise_mode_example` (synthetic, continues the audit example), `construction_dossier_example`
 - `eval/` — `run_eval.py` (one command), public synthetic good/weak pair + planted-missing citation refs; private golds read from the profile's `eval/academic-article-introduction/`
 
 ## Output Language

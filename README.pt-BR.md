@@ -4,6 +4,10 @@ Skills de agente que ajudam a planejar, escrever e auditar um artigo acadêmico 
 
 *Read in English: [README.md](README.md).*
 
+**Guia de uso:** [docs/pt-BR](docs/pt-BR/README.md) explica cada skill e cada modo, as decisões que cada uma pede a você e o caminho inteiro de um artigo, com um exemplo acompanhado do começo ao fim.
+
+[![Entrar na Comunidade no WhatsApp](docs/assets/whatsapp-community-pt-br.svg)](https://drrezende.com/pt/academic-article-agents?utm_source=github&utm_medium=readme) [![Dar estrela em academic-article-agents no GitHub](docs/assets/github-star-pt-br.svg)](https://github.com/lb-rezende/academic-article-agents) [![Seguir @rezendelb no Instagram](docs/assets/instagram-follow-pt-br.svg)](https://www.instagram.com/rezendelb/)
+
 ## Antes de começar: o que estas skills são, e o que não são
 
 As skills nasceram para os artigos do próprio autor, em Gestão de Projetos, e depois foram separadas de tudo o que era pessoal para que outros pesquisadores possam usá-las. Os **métodos** são gerais (o modelo CARS de Swales para a introdução, os movimentos de Peacock para a metodologia, Yang & Allison para a conclusão, a triangulação de cada citação com o PDF, e assim por diante). A **calibração** que vem junto (orçamento de palavras, convenções de periódico, exemplos) foi medida em periódicos de Gestão de Projetos, como IJPM, PMJ, IJMPB e Project Leadership and Society.
@@ -95,6 +99,8 @@ Para remover os links: `python install.py --uninstall --tools ... --scope ...`. 
 
 ## Primeiros passos depois do onboarding
 
+O [guia de uso](docs/pt-BR/README.md) trata de cada um destes passos em detalhe.
+
 - Primeira vez escrevendo um artigo assim: "me orienta" ou "por onde começo?" (`academic-article-mentor`). Ele acompanha você em cada passo abaixo.
 - Artigo novo: "criar repositório de artigo" (`academic-article-repo`, modo `init`), depois "construir a pergunta de pesquisa" e "a pergunta é nova?" (`academic-article-strategy`, modos `question` e `novelty`).
 - Estratégia fechada: "montar o roteiro do artigo" (`academic-article-mentor`, modo `roadmap`). Você recebe a lista completa de atividades deste artigo, etapa por etapa, e aprova antes de ela ser gravada em `08 - ROTEIRO.md`.
@@ -114,7 +120,7 @@ Os links apontam para esta pasta, então todas as ferramentas veem a versão nov
 
 ## Retorno e sugestões
 
-O GitHub é o único canal. Use as [Issues](https://github.com/lb-rezende/academic-article-agents/issues) para erros, melhorias de procedimento e calibração para outras áreas. Peça à ferramenta para "reportar problema": a skill de perfil monta o texto da issue **sem trecho do manuscrito, sem caminhos de arquivo e sem dados do perfil**, e você revisa antes de enviar.
+Use as [Issues no GitHub](https://github.com/lb-rezende/academic-article-agents/issues) para erros, melhorias de procedimento e calibração para outras áreas. Peça à ferramenta para "reportar problema": a skill de perfil monta o texto da issue **sem trecho do manuscrito, sem caminhos de arquivo e sem dados do perfil**, e você revisa antes de enviar. Para troca entre pesquisadores sobre o método e avisos de novas versões, entre na [Comunidade no WhatsApp](https://drrezende.com/pt/academic-article-agents?utm_source=github&utm_medium=readme).
 
 ## Para quem contribui
 

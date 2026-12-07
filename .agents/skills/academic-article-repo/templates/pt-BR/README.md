@@ -39,8 +39,8 @@ Os arquivos de governança levam os prefixos `01`–`06` para se agruparem entre
 - [[{{S:current_state}}]] — onde estamos, o que foi feito, próximos passos, decisões congeladas.
 - [[{{S:citations}}]] — conferência de citações (triangulação PDF × humano).
 - [[{{S:data}}]] — conferência de dados da própria pesquisa (Claim × Dado × Arquivo).
-- [[{{S:mentoring_log}}]] — registro de orientação: o que foi explicado, o que você decidiu, perguntas em aberto (mantido pela `academic-article-mentor`).
-- [[{{S:roadmap}}]] — o roteiro do artigo: todas as atividades que ele pede, etapa por etapa, onde cada uma fica e se está feita (montado com você pela `academic-article-mentor`, modo `roadmap`).
+- [[{{S:mentoring_log}}]] — registro de orientação: o que foi explicado, o que você decidiu, perguntas em aberto (mantido pelo mentor, `academic-article-mentor`).
+- [[{{S:roadmap}}]] — o roteiro do artigo: todas as atividades que ele pede, etapa por etapa, onde cada uma fica e se está feita (montado com você pelo mentor, `academic-article-mentor`, modo `roadmap`).
 - `README.md` / `AGENTS.md` / `CLAUDE.md` — mapa + regras da casa para os agentes (leia `AGENTS.md` primeiro).
 
 ---

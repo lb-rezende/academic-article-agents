@@ -2,7 +2,7 @@
 name: academic-article-mentor
 description: "Answers what comes next in an article and guides the author along the whole path: reads where the article stands, names the skill and mode to call, and, sized to the author's level, explains its method and the decisions its gates will ask for. Builds the article's roadmap with the author and keeps a mentoring log; never writes the manuscript. Triggers: próximo passo, qual o próximo passo, o que falta no artigo, em que etapa está o artigo, qual skill usar, me orienta, por onde começo, roteiro do artigo, what next, next step, where do I start, article roadmap, guide me, mentor me."
 metadata:
-  version: "0.2.0"
+  version: "0.2.1"
   last_updated: "2026-12-06"
   status: active
   discipline_focus: "Any field; the path and the methods are the family's, the level and the language come from the author profile"

@@ -4,6 +4,10 @@ Agent skills that help you plan, write and audit an academic journal article, se
 
 *Leia em português: [README.pt-BR.md](README.pt-BR.md).*
 
+**User guide:** [docs/en](docs/en/README.md) explains every skill and every mode, the decisions each one asks of you, and the whole path of an article, with one worked example from start to finish.
+
+[![Join the WhatsApp Community](docs/assets/whatsapp-community-en.svg)](https://drrezende.com/academic-article-agents?utm_source=github&utm_medium=readme) [![Star academic-article-agents on GitHub](docs/assets/github-star-en.svg)](https://github.com/lb-rezende/academic-article-agents) [![Follow @rezendelb on Instagram](docs/assets/instagram-follow-en.svg)](https://www.instagram.com/rezendelb/)
+
 ## Before you start: what these skills are, and what they are not
 
 These skills were first built for the author's own Project Management articles, and then separated from everything personal so other researchers can use them. The **methods** are general (Swales' CARS model for introductions, Peacock's moves for methods, Yang & Allison for conclusions, the triangulation of every citation against its PDF, and so on). The **calibration** that comes with them (word budgets, journal conventions, worked examples) was measured on Project Management journals such as IJPM, PMJ, IJMPB and Project Leadership and Society.
@@ -95,6 +99,8 @@ To remove the links: `python install.py --uninstall --tools ... --scope ...`. Yo
 
 ## First steps after the onboarding
 
+The [user guide](docs/en/README.md) covers each of these steps in depth.
+
 - New to writing articles this way: "guide me" or "where do I start?" (`academic-article-mentor`). It walks beside you through every step below.
 - New article: "create an article repository" (`academic-article-repo`, mode `init`), then "build my research question" and "is my question new?" (`academic-article-strategy`, modes `question` and `novelty`).
 - Strategy closed: "build my article roadmap" (`academic-article-mentor`, mode `roadmap`). You get the full list of activities for this article, step by step, and approve it before it is written to `08 - ROADMAP.md`.
@@ -114,7 +120,7 @@ The links point to this folder, so every tool sees the new version at once. To b
 
 ## Feedback
 
-GitHub is the only channel. Please use [Issues](https://github.com/lb-rezende/academic-article-agents/issues) for errors, procedure improvements, and calibration for other fields. Ask your tool to "report a problem": the profile skill drafts the issue for you **without manuscript text, file paths or profile data**, and you review it before sending.
+Please use [GitHub Issues](https://github.com/lb-rezende/academic-article-agents/issues) for errors, procedure improvements, and calibration for other fields. Ask your tool to "report a problem": the profile skill drafts the issue for you **without manuscript text, file paths or profile data**, and you review it before sending. For peer discussion on scholarly methods and release announcements, join the [WhatsApp Community](https://drrezende.com/academic-article-agents?utm_source=github&utm_medium=readme).
 
 ## For contributors
 

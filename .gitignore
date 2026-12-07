@@ -13,6 +13,7 @@
 !/install.py
 !/.github/
 !/.githooks/
+!/docs/
 
 !/tools/
 /tools/local/

@@ -20,7 +20,7 @@ updated: {{DATA}}
 # Roteiro
 
 > [!note] Para que serve este arquivo
-> Todas as atividades que este artigo pede, etapa por etapa, com onde cada uma fica e como saber que está feita. A `academic-article-mentor` monta o roteiro com você quando a estratégia fecha (modo `roadmap`), a partir das atividades que cada skill lista no seu cartão de ensino, mais as atividades que só este artigo tem. Você aprova antes de ele ser gravado aqui. Quando uma escolha muda (emenda do protocolo, dados novos, outra revista, os pareceres da revista), a mentora propõe uma revisão datada. A cada sessão ela confere as atividades que um arquivo comprova e atualiza a situação; as marcadas `author` são suas. Situação: `feito`, `em-andamento`, `a-fazer`, `não-se-aplica`.
+> Todas as atividades que este artigo pede, etapa por etapa, com onde cada uma fica e como saber que está feita. O mentor (`academic-article-mentor`) monta o roteiro com você quando a estratégia fecha (modo `roadmap`), a partir das atividades que cada skill lista no seu cartão de ensino, mais as atividades que só este artigo tem. Você aprova antes de ele ser gravado aqui. Quando uma escolha muda (emenda do protocolo, dados novos, outra revista, os pareceres da revista), o mentor propõe uma revisão datada. A cada sessão ele confere as atividades que um arquivo comprova e atualiza a situação; as marcadas `author` são suas. Situação: `feito`, `em-andamento`, `a-fazer`, `não-se-aplica`.
 
 ## 1 — Perfil
 

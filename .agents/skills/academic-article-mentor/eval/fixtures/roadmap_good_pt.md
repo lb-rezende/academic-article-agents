@@ -34,7 +34,7 @@ updated: 2026-11-10
 | id | Atividade | Origem | Por | Onde | Feito quando | Situação | Data |
 |---|---|---|---|---|---|---|---|
 | `strategy.question` | Escrever a pergunta de pesquisa e testá-la | catálogo | strategy question | `<strategy>` | `section <strategy> § Research question;Pergunta de pesquisa` | a-fazer |  |
-| `mentor.level` | Dizer à mentora seu nível de experiência | catálogo | mentor start | `<profile>/author.toml` | `author` | feito | 2026-11-02 |
+| `mentor.level` | Dizer ao mentor seu nível de experiência | catálogo | mentor start | `<profile>/author.toml` | `author` | feito | 2026-11-02 |
 
 ## 4 — Busca de literatura
 

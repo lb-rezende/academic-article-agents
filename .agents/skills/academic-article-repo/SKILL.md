@@ -2,7 +2,7 @@
 name: academic-article-repo
 description: "Creates, reorganises and audits an article repository: numbered folders, governance files, citation and data ledgers, manuscript plan, human to-do protocol. Its mode next (next_step.py) reports where the article stands; the author's question about the next step goes to academic-article-mentor, which runs it. Triggers: criar repositório de artigo, novo artigo, montar repositório, organizar meu artigo, reorganizar repositório, estrutura de pastas do artigo, auditar repositório, mapa do repositório, scaffold repo, new paper repository, organise my article."
 metadata:
-  version: "0.11.0"
+  version: "0.11.1"
   last_updated: "2026-12-06"
   status: active
   skill_type: "infrastructure / repository governance (NOT rhetorical craft)"
